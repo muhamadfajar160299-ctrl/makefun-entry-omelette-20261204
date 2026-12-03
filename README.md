@@ -4,9 +4,9 @@ One complete omelette recipe: exact amounts, step-by-step cooking with times and
 
 - Bounty: [One Pan, One Perfect Omelette](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
 
-[![Bounty](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93/badge/bounty)](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
-[![Rank](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93/badge/rank/muhamadfajar160299-ctrl/makefun-entry-omelette-20261204)](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
-[![Reward](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93/badge/reward)](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
+[![Bounty](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93.svg)](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
+[![Rank](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93/muhamadfajar160299-ctrl/makefun-entry-omelette-20261204/rank.svg)](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
+[![Reward](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93/muhamadfajar160299-ctrl/makefun-entry-omelette-20261204/reward.svg)](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
 
 ## How it works
 
